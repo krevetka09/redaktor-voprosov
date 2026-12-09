@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Виртуальное окружение
+venv/
+.venv/
+
+# Сборка PyInstaller
+build/
+dist/
+
+# Пользовательские файлы редактора
+/state.json
+*.tmp
+*.part
+
+# Файлы IDE и ОС
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
